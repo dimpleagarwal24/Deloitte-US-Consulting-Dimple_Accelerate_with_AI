@@ -1,5 +1,13 @@
 # Medallion Pipeline
 
+## Demo recording
+
+- [View the recording in this repository](./GMT20261208-163529_Recording_1920x1080.mp4)
+- [Open or download the MP4](./GMT20261208-163529_Recording_1920x1080.mp4?raw=true)
+- Recording commit: [95d48fc](https://github.com/dimpleagarwal24/Deloitte-US-Consulting-Dimple_Accelerate_with_AI/commit/95d48fc4f188fae767b752b48302ac10dd985ad8)
+
+If GitHub does not display an inline player, use the download link and open the MP4 locally.
+
 A local CLI that turns CSV files and a business question into an auditable
 Bronze/Silver/Gold pipeline and a standalone HTML analytics report.
 GitHub Models proposes mapping rules; humans approve them; Python executes them.
